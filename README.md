@@ -1,1 +1,0 @@
-task for deep learning 
